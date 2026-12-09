@@ -1,4 +1,51 @@
-site_id,site_name,latitude,longitude,site_type,data_status
-1,Demo site A,16.5062,80.6480,Roadside,DEMO coordinates - verify
-2,Demo site B,16.5150,80.6320,Park,DEMO coordinates - verify
-3,Demo site C,16.4950,80.6580,Industrial zone,DEMO coordinates - verify
+site_id	site_name	latitude	longitude	site_type	data_status
+1	Demo Roadside 1 - Delhi	28.6151	77.2078	Roadside	DEMO point - verify exact location, ownership, access and planting suitability
+2	Demo Roadside 2 - Mumbai	19.0778	72.8759	Roadside	DEMO point - verify exact location, ownership, access and planting suitability
+3	Demo Public park 1 - Bengaluru	12.974	77.5922	Public park	DEMO point - verify exact location, ownership, access and planting suitability
+4	Demo Public park 2 - Hyderabad	17.388	78.4837	Public park	DEMO point - verify exact location, ownership, access and planting suitability
+5	Demo Vacant plot 1 - Chennai	13.0863	80.2671	Vacant plot	DEMO point - verify exact location, ownership, access and planting suitability
+6	Demo Vacant plot 2 - Kolkata	22.5768	88.3597	Vacant plot	DEMO point - verify exact location, ownership, access and planting suitability
+7	Demo School campus 1 - Pune	18.5252	73.8519	School campus	DEMO point - verify exact location, ownership, access and planting suitability
+8	Demo School campus 2 - Jaipur	26.9178	75.7819	School campus	DEMO point - verify exact location, ownership, access and planting suitability
+9	Demo College campus 1 - Kochi	9.9372	76.2613	College campus	DEMO point - verify exact location, ownership, access and planting suitability
+10	Demo College campus 2 - Bhopal	23.2665	77.406	College campus	DEMO point - verify exact location, ownership, access and planting suitability
+11	Demo Hospital campus 1 - Delhi	28.6211	77.2018	Hospital campus	DEMO point - verify exact location, ownership, access and planting suitability
+12	Demo Hospital campus 2 - Mumbai	19.0838	72.8699	Hospital campus	DEMO point - verify exact location, ownership, access and planting suitability
+13	Demo Government office campus 1 - Bengaluru	12.98	77.5862	Government office campus	DEMO point - verify exact location, ownership, access and planting suitability
+14	Demo Government office campus 2 - Hyderabad	17.394	78.4777	Government office campus	DEMO point - verify exact location, ownership, access and planting suitability
+15	Demo Residential area 1 - Chennai	13.0923	80.2611	Residential area	DEMO point - verify exact location, ownership, access and planting suitability
+16	Demo Residential area 2 - Kolkata	22.5828	88.3537	Residential area	DEMO point - verify exact location, ownership, access and planting suitability
+17	Demo Apartment complex 1 - Pune	18.5312	73.8459	Apartment complex	DEMO point - verify exact location, ownership, access and planting suitability
+18	Demo Apartment complex 2 - Jaipur	26.9238	75.7759	Apartment complex	DEMO point - verify exact location, ownership, access and planting suitability
+19	Demo Community space 1 - Kochi	9.9432	76.2553	Community space	DEMO point - verify exact location, ownership, access and planting suitability
+20	Demo Community space 2 - Bhopal	23.2725	77.4	Community space	DEMO point - verify exact location, ownership, access and planting suitability
+21	Demo Playground 1 - Delhi	28.6271	77.1958	Playground	DEMO point - verify exact location, ownership, access and planting suitability
+22	Demo Playground 2 - Mumbai	19.0898	72.8639	Playground	DEMO point - verify exact location, ownership, access and planting suitability
+23	Demo Sports complex 1 - Bengaluru	12.986	77.5802	Sports complex	DEMO point - verify exact location, ownership, access and planting suitability
+24	Demo Sports complex 2 - Hyderabad	17.4	78.4717	Sports complex	DEMO point - verify exact location, ownership, access and planting suitability
+25	Demo Industrial area 1 - Chennai	13.0983	80.2551	Industrial area	DEMO point - verify exact location, ownership, access and planting suitability
+26	Demo Industrial area 2 - Kolkata	22.5888	88.3477	Industrial area	DEMO point - verify exact location, ownership, access and planting suitability
+27	Demo Commercial complex 1 - Pune	18.5372	73.8399	Commercial complex	DEMO point - verify exact location, ownership, access and planting suitability
+28	Demo Commercial complex 2 - Jaipur	26.9298	75.7699	Commercial complex	DEMO point - verify exact location, ownership, access and planting suitability
+29	Demo Railway station surroundings 1 - Kochi	9.9492	76.2493	Railway station surroundings	DEMO point - verify exact location, ownership, access and planting suitability
+30	Demo Railway station surroundings 2 - Bhopal	23.2785	77.394	Railway station surroundings	DEMO point - verify exact location, ownership, access and planting suitability
+31	Demo Bus terminal surroundings 1 - Delhi	28.6331	77.1898	Bus terminal surroundings	DEMO point - verify exact location, ownership, access and planting suitability
+32	Demo Bus terminal surroundings 2 - Mumbai	19.0958	72.8579	Bus terminal surroundings	DEMO point - verify exact location, ownership, access and planting suitability
+33	Demo Canal or waterbody edge 1 - Bengaluru	12.992	77.5742	Canal or waterbody edge	DEMO point - verify exact location, ownership, access and planting suitability
+34	Demo Canal or waterbody edge 2 - Hyderabad	17.406	78.4657	Canal or waterbody edge	DEMO point - verify exact location, ownership, access and planting suitability
+35	Demo Riverfront 1 - Chennai	13.1043	80.2491	Riverfront	DEMO point - verify exact location, ownership, access and planting suitability
+36	Demo Riverfront 2 - Kolkata	22.5948	88.3417	Riverfront	DEMO point - verify exact location, ownership, access and planting suitability
+37	Demo Urban plaza 1 - Pune	18.5432	73.8339	Urban plaza	DEMO point - verify exact location, ownership, access and planting suitability
+38	Demo Urban plaza 2 - Jaipur	26.9358	75.7639	Urban plaza	DEMO point - verify exact location, ownership, access and planting suitability
+39	Demo Parking area 1 - Kochi	9.9552	76.2433	Parking area	DEMO point - verify exact location, ownership, access and planting suitability
+40	Demo Parking area 2 - Bhopal	23.2845	77.388	Parking area	DEMO point - verify exact location, ownership, access and planting suitability
+41	Demo Market area 1 - Delhi	28.6391	77.1838	Market area	DEMO point - verify exact location, ownership, access and planting suitability
+42	Demo Market area 2 - Mumbai	19.1018	72.8519	Market area	DEMO point - verify exact location, ownership, access and planting suitability
+43	Demo Temple or public institution grounds 1 - Bengaluru	12.998	77.5682	Temple or public institution grounds	DEMO point - verify exact location, ownership, access and planting suitability
+44	Demo Temple or public institution grounds 2 - Hyderabad	17.412	78.4597	Temple or public institution grounds	DEMO point - verify exact location, ownership, access and planting suitability
+45	Demo Urban forest edge 1 - Chennai	13.1103	80.2431	Urban forest edge	DEMO point - verify exact location, ownership, access and planting suitability
+46	Demo Urban forest edge 2 - Kolkata	22.6008	88.3357	Urban forest edge	DEMO point - verify exact location, ownership, access and planting suitability
+47	Demo Median or traffic island 1 - Pune	18.5492	73.8279	Median or traffic island	DEMO point - verify exact location, ownership, access and planting suitability
+48	Demo Median or traffic island 2 - Jaipur	26.9418	75.7579	Median or traffic island	DEMO point - verify exact location, ownership, access and planting suitability
+49	Demo Redevelopment site 1 - Kochi	9.9612	76.2373	Redevelopment site	DEMO point - verify exact location, ownership, access and planting suitability
+50	Demo Redevelopment site 2 - Bhopal	23.2905	77.382	Redevelopment site	DEMO point - verify exact location, ownership, access and planting suitability
