@@ -1,0 +1,10 @@
+GreenZone AI Expected Pollution Capture dataset guide
+
+In data/plants.csv, fill these columns only with traceable, species-specific annual rates:
+- pm25_removal_g_tree_year: PM2.5 mass removed per tree per year in grams
+- pm10_removal_g_tree_year: PM10 mass removed per tree per year in grams
+- removal_rate_source: full paper/report citation or DOI/URL and relevant page/table
+
+Leave a field blank if no applicable value is available. Do not convert leaf dust loading into annual tree removal without a validated method. Rates from another climate/species/site may not transfer to Vijayawada.
+
+The app computes: estimated kg/year = estimated plant count × grams/tree/year ÷ 1000. This is pollutant mass capture, NOT an ambient AQI or concentration reduction forecast.

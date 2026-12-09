@@ -1,0 +1,25 @@
+site_type,usable_area_m2,temperature_c,aqi,water_availability,suitability_label
+Park,500,36,120,High,High
+Roadside,100,40,180,Medium,Medium
+Rooftop,80,39,150,Low,Low
+Industrial zone,300,41,210,Medium,Medium
+Park,250,35,95,High,High
+Roadside,60,38,160,Low,Low
+Rooftop,150,37,110,Medium,Medium
+Industrial zone,450,39,190,Medium,Medium
+Park,800,34,85,High,High
+Roadside,180,37,130,Medium,Medium
+Rooftop,40,40,220,Low,Low
+Industrial zone,120,42,260,Low,Low
+Park,350,36,140,Medium,High
+Roadside,90,39,205,Low,Low
+Rooftop,100,36,100,Medium,Medium
+Industrial zone,250,40,230,Medium,Medium
+Park,200,38,170,Low,Medium
+Roadside,220,35,90,High,High
+Rooftop,60,41,280,Low,Low
+Industrial zone,500,37,150,High,High
+Park,120,39,210,Low,Low
+Roadside,130,36,115,Medium,Medium
+Rooftop,200,35,80,High,High
+Industrial zone,180,41,245,Low,Low

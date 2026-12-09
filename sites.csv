@@ -1,0 +1,4 @@
+site_id,site_name,latitude,longitude,site_type,data_status
+1,Demo site A,16.5062,80.6480,Roadside,DEMO coordinates - verify
+2,Demo site B,16.5150,80.6320,Park,DEMO coordinates - verify
+3,Demo site C,16.4950,80.6580,Industrial zone,DEMO coordinates - verify
